@@ -1,0 +1,15 @@
+{
+  "name": "github-mcp-multi-user-auth-test",
+  "version": "1.0.0",
+  "description": "Multi-user web server that connects each user to GitHub's remote MCP server with their own OAuth token",
+  "type": "module",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file=.env server.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "express": "^4.22.3"
+  }
+}
